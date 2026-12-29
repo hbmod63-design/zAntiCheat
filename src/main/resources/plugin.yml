@@ -1,0 +1,19 @@
+name: ZAntiCheat
+version: 1.0.0
+main: me.zac.ZAntiCheat
+api-version: '1.21'
+commands:
+  alertac:
+    description: Toggle anticheat alerts
+    permission: zanticheat.alerts
+  actesting:
+    description: Spawn a test bot
+    permission: zanticheat.test
+  actestexit:
+    description: Remove your test bot
+    permission: zanticheat.test
+permissions:
+  zanticheat.alerts:
+    default: op
+  zanticheat.test:
+    default: op
